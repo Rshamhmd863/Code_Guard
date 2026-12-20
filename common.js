@@ -2,7 +2,7 @@
 // Where the backend lives. Served by the backend itself (http://127.0.0.1:8000) -> same origin.
 // Opened from Live Server / another port / file:// -> fall back to the backend on port 8000.
 // You can always override it by setting window.API_BASE before this script loads.
-const BACKEND_URL = "http://127.0.0.1:8000";
+const BACKEND_URL = "codeguard-production-2bf524e1.up.railway.app";
 const API_BASE_URL = (() => {
   if (window.API_BASE !== undefined) return window.API_BASE;
   const { protocol, hostname, port } = location;
